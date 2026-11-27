@@ -101,6 +101,7 @@ DoubtHive/
 └── README.md
 ```
 
+<<<<<<< HEAD
 ---
 
 ## Prerequisites
@@ -331,3 +332,81 @@ How it works / safety:
 - Faculty verification badge
 - Rate-limit admin actions separately
 - Email confirmation on registration
+=======
+*Note: The backend folder structure above is illustrative; adjust it to match your actual files.*
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/DoubtHive.git
+cd DoubtHive
+```
+
+### 2. Install Frontend Dependencies
+
+```bash
+cd client
+npm install
+```
+
+### 3. Install Backend Dependencies
+
+Open another terminal:
+
+```bash
+cd server
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file inside the server folder.
+
+Configure your MongoDB connection string, JWT secret, and other required environment variables according to your server configuration.
+
+**Never upload your actual `.env` file or secret keys to GitHub.**
+
+### 5. Run the Backend
+
+```bash
+cd server
+npm run dev
+```
+
+### 6. Run the Frontend
+
+```bash
+cd client
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## 🚀 Future Enhancements
+
+- AI-powered doubt recommendations.
+- Real-time doubt notifications.
+- Advanced analytics for student learning progress.
+- More interactive learning resources.
+- Enhanced mobile responsiveness.
+
+## 👩‍💻 Developed By
+
+**Shaliha U**
+
+**Sherly Priya S**
+
+Computer Science and Engineering
+
+## 🎓 Project Type
+
+College Mini Project
+
+## ❤️ Acknowledgement
+
+Developed with the aim of making academic learning more collaborative, accessible, and engaging.
+
+**DoubtHive – Every Doubt Deserves an Answer! 🐝**
+>>>>>>> 6e7c2beb6638543f9c5d856cbc8a5cc14a46320a
